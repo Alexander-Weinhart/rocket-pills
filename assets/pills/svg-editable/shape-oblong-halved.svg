@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Halved oblong pill shape">
+  <rect x="30" y="36" width="280" height="128" rx="64" fill="var(--pill-edge, #b8b8b8)" />
+  <rect id="pill-body" x="20" y="26" width="280" height="128" rx="64" fill="var(--pill-base, #ffffff)" />
+  <path d="M160 42v96" fill="none" stroke="var(--pill-edge, #b8b8b8)" stroke-width="8" stroke-linecap="round" />
+</svg>

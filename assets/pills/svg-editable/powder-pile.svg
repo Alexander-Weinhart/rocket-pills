@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" role="img" aria-label="Editable powder pile">
+  <defs>
+    <radialGradient id="powderCore" cx="0.48" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="var(--pill-base, #eff2f4)" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="150" cy="136" rx="108" ry="22" fill="rgba(93,108,119,0.12)" />
+  <path d="M48 138c18-28 58-72 102-72 47 0 87 44 102 72Z" fill="url(#powderCore)" stroke="var(--pill-edge, #aeb8bf)" stroke-width="3" />
+  <circle cx="102" cy="118" r="5" fill="rgba(255,255,255,0.85)" />
+  <circle cx="132" cy="102" r="4" fill="rgba(201,209,214,0.9)" />
+  <circle cx="174" cy="114" r="5" fill="rgba(245,247,248,0.95)" />
+  <circle cx="198" cy="126" r="3" fill="rgba(199,206,211,0.85)" />
+</svg>

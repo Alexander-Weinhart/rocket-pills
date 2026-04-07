@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Editable injection vial with puncture cap">
+  <defs>
+    <linearGradient id="vialGlass" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#f7fbfd" />
+      <stop offset="1" stop-color="#d8e4ea" />
+    </linearGradient>
+  </defs>
+  <rect x="100" y="18" width="84" height="32" rx="10" fill="#d4dde2" stroke="#8a97a0" stroke-width="4" />
+  <rect x="110" y="34" width="64" height="18" rx="6" fill="var(--pill-base, #8496ab)" />
+  <rect x="84" y="46" width="116" height="132" rx="22" fill="url(#vialGlass)" stroke="var(--pill-edge, #86929a)" stroke-width="4" />
+  <rect x="92" y="76" width="100" height="38" rx="10" fill="var(--label-base, #fffaf2)" />
+</svg>

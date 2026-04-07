@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 300" role="img" aria-label="Editable syrup bottle">
+  <defs>
+    <linearGradient id="syrupGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#80441a" />
+      <stop offset="1" stop-color="#4a230d" />
+    </linearGradient>
+  </defs>
+  <rect x="70" y="18" width="80" height="44" rx="12" fill="#f8fafb" stroke="#8f98a0" stroke-width="4" />
+  <rect x="46" y="50" width="128" height="214" rx="34" fill="url(#syrupGlass)" stroke="var(--pill-edge, #43200d)" stroke-width="4" />
+  <rect x="34" y="90" width="152" height="88" rx="18" fill="var(--label-base, #f5efe6)" stroke="#cab8a5" stroke-width="3" />
+</svg>

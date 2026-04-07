@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="Editable transdermal patch">
+  <defs>
+    <linearGradient id="patchFace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="var(--pill-base, #f3e9d9)" />
+      <stop offset="1" stop-color="var(--pill-accent, #d7c2a4)" />
+    </linearGradient>
+  </defs>
+  <rect x="28" y="28" width="164" height="164" rx="42" fill="url(#patchFace)" stroke="var(--pill-edge, #b79b74)" stroke-width="4" />
+  <rect x="48" y="48" width="124" height="124" rx="28" fill="rgba(255,255,255,0.32)" />
+  <path d="M74 84c14-10 30-15 48-15" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="4" stroke-linecap="round" />
+</svg>

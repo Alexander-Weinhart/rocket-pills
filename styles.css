@@ -1,0 +1,571 @@
+@define-color ferrari_red #0006e1;
+@define-color ferrari_red_dark #080bb8;
+@define-color ferrari_red_deep #0f128f;
+@define-color ferrari_red_soft #d6d9ff;
+@define-color ferrari_red_tint #f1f3ff;
+@define-color ferrari_red_tint_strong #e5e8ff;
+@define-color button_blue_bg #f7f9ff;
+@define-color button_blue_hover #eef3ff;
+@define-color button_blue_border #b9c7ea;
+@define-color button_blue_text #2c4b8f;
+@define-color shell_bg #f6f9ff;
+@define-color shell_bg_alt #ecf1ff;
+@define-color surface_bg #ffffff;
+@define-color surface_overlay rgba(255, 255, 255, 0.98);
+@define-color border_soft #d2d9ea;
+@define-color border_strong #abb5d5;
+@define-color text_main #20232f;
+@define-color text_muted #60667c;
+@define-color text_on_red #ffffff;
+@define-color success_bg #dcf3ff;
+@define-color success_fg #164b6e;
+@define-color success_border #8bcbef;
+@define-color danger_bg #e7e9ff;
+@define-color danger_fg #1b20a3;
+@define-color danger_border #939aef;
+
+* {
+  font-family: "Sono", "Sono Regular", "Cantarell", "Noto Sans", sans-serif;
+  color: @text_main;
+}
+
+label,
+label:backdrop {
+  color: @text_main;
+  opacity: 1;
+}
+
+window {
+  background: @shell_bg;
+}
+
+.app-root {
+  background: transparent;
+}
+
+.header-wrap {
+  padding: 20px;
+  border-bottom: 1px solid @border_strong;
+  background: rgba(255, 252, 250, 0.98);
+}
+
+.title-main {
+  font-family: "Quadrillion", "Quadrillion Sb", serif;
+  font-size: 30px;
+  font-weight: 400;
+  letter-spacing: 0.4px;
+  color: @text_main;
+  opacity: 1;
+}
+
+.title-sub {
+  font-family: "Sono", "Sono Light", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: @text_muted;
+  opacity: 1;
+}
+
+.stepper-row {
+  border-radius: 14px;
+  padding: 8px;
+  background: @shell_bg_alt;
+  border: 1px solid @border_strong;
+  box-shadow: 0 8px 18px rgba(225, 6, 0, 0.05);
+}
+
+.step-reel {
+  font-family: "Sono", "Sono Medium", monospace;
+  font-size: 14px;
+  font-weight: 600;
+  color: @text_main;
+}
+
+.step-lamp {
+  font-family: "Sono", "Sono SemiBold", sans-serif;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-weight: 600;
+  color: @button_blue_text;
+  background: @button_blue_bg;
+  border: 1px solid @button_blue_border;
+}
+
+.step-lamp-active {
+  color: @button_blue_text;
+  background: @ferrari_red_tint;
+  border: 1px solid @button_blue_border;
+  box-shadow: 0 2px 8px rgba(8, 11, 184, 0.10);
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.98);
+  border-radius: 16px;
+  padding: 12px 14px;
+  border: 1px solid @border_soft;
+  box-shadow: 0 8px 20px rgba(109, 67, 52, 0.08);
+}
+
+.stat-label {
+  font-family: "Sono", "Sono Light", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: @text_muted;
+  opacity: 1;
+}
+
+.stat-value {
+  font-family: "Sono", "Sono ExtraBold", sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  color: @text_main;
+  opacity: 1;
+}
+
+.content-pane {
+  padding: 6px;
+}
+
+.panel-shell {
+  background: @surface_overlay;
+  border-radius: 18px;
+  border: 1px solid @border_soft;
+  padding: 12px;
+  box-shadow: 0 12px 28px rgba(109, 67, 52, 0.08);
+}
+
+.panel-title {
+  font-family: "Sono", "Sono Bold", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: @text_main;
+  opacity: 1;
+}
+
+.panel-hint {
+  font-family: "Sono", "Sono Light", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: @text_muted;
+  opacity: 1;
+}
+
+.med-list row,
+.reminder-list row {
+  border-radius: 12px;
+  margin-bottom: 4px;
+  background: @surface_bg;
+  border: 1px solid @border_soft;
+  box-shadow: 0 4px 10px rgba(109, 67, 52, 0.04);
+}
+
+.med-list,
+.med-list:backdrop,
+.reminder-list,
+.reminder-list:backdrop {
+  background: @surface_bg;
+  color: @text_main;
+  padding-right: 20px;
+}
+
+.med-list rowbox,
+.med-list > row,
+.med-list > rowbox,
+.reminder-list rowbox,
+.reminder-list > row,
+.reminder-list > rowbox {
+  background: @surface_bg;
+  color: @text_main;
+}
+
+.med-list row:selected {
+  background: #f5f8ff;
+  border: 2px solid @border_strong;
+}
+
+.med-row-title {
+  font-family: "Sono", "Sono SemiBold", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: @text_main;
+  opacity: 1;
+}
+
+.med-row-sub,
+.med-row-days {
+  font-family: "Sono", "Sono Regular", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: @text_main;
+  opacity: 1;
+}
+
+.avatar-chip {
+  background: #eff4ff;
+  border-radius: 10px;
+  padding: 3px;
+}
+
+.editor-frame {
+  background: @surface_bg;
+  border-radius: 14px;
+  border: 1px solid @border_soft;
+  padding: 12px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+.field-label {
+  font-family: "Sono", "Sono Medium", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: @text_main;
+  opacity: 1;
+}
+
+.dose-block {
+  background: @shell_bg_alt;
+  border-radius: 12px;
+  border: 1px solid @border_soft;
+  padding: 10px;
+}
+
+.badge {
+  font-family: "Sono", "Sono SemiBold", sans-serif;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.badge-s2 {
+  background: @danger_bg;
+  color: @danger_fg;
+  border-color: @danger_border;
+}
+
+.badge-standard {
+  background: @success_bg;
+  color: @success_fg;
+  border-color: @success_border;
+}
+
+.pill-btn {
+  font-family: "Sono", "Sono SemiBold", sans-serif;
+  border-radius: 10px;
+  font-weight: 600;
+  background: @button_blue_bg;
+  color: @button_blue_text;
+  border: 1px solid @button_blue_border;
+  min-height: 34px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  box-shadow: 0 3px 8px rgba(44, 75, 143, 0.06);
+}
+
+menubutton.pill-btn,
+menubutton.pill-btn:backdrop {
+  border: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+button {
+  font-family: "Sono", "Sono SemiBold", sans-serif;
+  background: @button_blue_bg;
+  color: @button_blue_text;
+  min-height: 34px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  box-shadow: none;
+}
+
+button label {
+  color: @button_blue_text;
+  opacity: 1;
+}
+
+button:hover,
+menubutton > button:hover,
+menubutton button:hover {
+  background: @button_blue_hover;
+  border-color: @ferrari_red_tint_strong;
+}
+
+button.suggested-action,
+button.suggested-action label,
+.suggested-action {
+  background: @button_blue_bg;
+  color: @button_blue_text;
+  border-color: @button_blue_border;
+  box-shadow: 0 3px 8px rgba(44, 75, 143, 0.06);
+}
+
+button.destructive-action,
+button.destructive-action label,
+.destructive-action {
+  background: @button_blue_bg;
+  color: @button_blue_text;
+  border-color: @button_blue_border;
+}
+
+menubutton,
+menubutton:backdrop {
+  background: transparent;
+  box-shadow: none;
+}
+
+menubutton > button,
+menubutton > button:backdrop,
+menubutton button,
+menubutton button:backdrop {
+  background: @button_blue_bg;
+  color: @button_blue_text;
+  border: 1px solid @button_blue_border;
+  box-shadow: none;
+}
+
+entry,
+entry:focus,
+entry:backdrop {
+  background: @surface_bg;
+  color: @text_main;
+  border: 1px solid @border_strong;
+  caret-color: @text_main;
+}
+
+entry selection {
+  background-color: #d8dff2;
+  color: @text_main;
+}
+
+spinbutton,
+spinbutton:focus,
+spinbutton:backdrop {
+  background: @surface_bg;
+  color: @text_main;
+  border: 1px solid @border_strong;
+}
+
+spinbutton text,
+spinbutton entry,
+spinbutton entry:focus,
+spinbutton entry:backdrop {
+  background: @surface_bg;
+  color: @text_main;
+}
+
+list,
+list row,
+list row label,
+scrolledwindow {
+  color: @text_main;
+}
+
+scrolledwindow,
+scrolledwindow:backdrop,
+scrolledwindow viewport,
+scrolledwindow > viewport,
+scrolledwindow > widget,
+viewport,
+viewport:backdrop {
+  background: @surface_bg;
+  color: @text_main;
+}
+
+.list-scroll scrollbar.vertical {
+  min-width: 14px;
+  margin: 6px 6px 6px 0;
+  padding: 2px;
+  background: transparent;
+}
+
+.list-scroll scrollbar.vertical trough {
+  background: #ebf1ff;
+  border: 1px solid @border_soft;
+  border-radius: 999px;
+}
+
+.list-scroll scrollbar.vertical slider {
+  min-width: 10px;
+  min-height: 44px;
+  background: #acb4c9;
+  border: 1px solid @border_strong;
+  border-radius: 999px;
+}
+
+.list-scroll scrollbar.vertical slider:hover {
+  background: #99a1ba;
+}
+
+.list-scroll scrollbar.vertical slider:active {
+  background: #878fa9;
+}
+
+listview,
+listview:backdrop,
+listview row,
+listview row:backdrop,
+listview row label {
+  background: @surface_bg;
+  color: @text_main;
+}
+
+list row,
+list row:backdrop,
+.med-list row,
+.reminder-list row {
+  background: @surface_bg;
+  color: @text_main;
+}
+
+combobox,
+combobox:backdrop,
+combobox box,
+combobox button,
+combobox button:backdrop,
+combobox cellview,
+combobox entry,
+combobox entry:backdrop,
+combobox popover {
+  background: @surface_bg;
+  color: @text_main;
+  border-color: @border_strong;
+}
+
+combobox arrow {
+  color: @text_muted;
+}
+
+combobox button,
+combobox button:backdrop {
+  min-height: 34px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+popover,
+popover:backdrop,
+popover contents,
+popover box,
+popover list,
+popover list row,
+popover list row label,
+menu,
+menuitem,
+modelbutton {
+  background: @surface_bg;
+  color: @text_main;
+}
+
+window.popup,
+window.popup:backdrop,
+window.popup contents,
+window.popup listview,
+window.popup listview row,
+window.popup listview row label,
+window.popup scrolledwindow,
+window.popup viewport,
+window.popup box {
+  background: @surface_bg;
+  color: @text_main;
+}
+
+entry popover,
+entry popover contents,
+entry popover listview,
+entry popover listview row,
+entry popover listview row label {
+  background: @surface_bg;
+  color: @text_main;
+}
+
+switch,
+switch:backdrop {
+  background: @surface_bg;
+  border: 1px solid @border_strong;
+}
+
+checkbutton,
+checkbutton:backdrop,
+checkbutton label,
+checkbutton label:backdrop {
+  background: transparent;
+  color: @text_main;
+}
+
+checkbutton > check,
+checkbutton check,
+checkbutton > check:backdrop,
+checkbutton check:backdrop {
+  background: @surface_bg;
+  color: @text_main;
+  border: 1px solid @border_strong;
+}
+
+checkbutton > check:checked,
+checkbutton check:checked,
+checkbutton > check:indeterminate,
+checkbutton check:indeterminate {
+  background: #f5f8ff;
+  color: @text_main;
+  border: 1px solid @border_strong;
+}
+
+checkbutton:hover > check,
+checkbutton:hover check {
+  background: #f4f7ff;
+}
+
+.reminder-title {
+  font-family: "Sono", "Sono SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: @text_main;
+  opacity: 1;
+}
+
+.reminder-sub {
+  font-family: "Sono", "Sono Regular", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: @text_main;
+  opacity: 1;
+}
+
+.warning-text {
+  font-family: "Sono", "Sono Medium", sans-serif;
+  color: #1663a3;
+  font-weight: 500;
+}
+
+.danger-text {
+  font-family: "Sono", "Sono Medium", sans-serif;
+  color: @danger_fg;
+  font-weight: 500;
+}
+
+.title-main:backdrop,
+.title-sub:backdrop,
+.stat-label:backdrop,
+.stat-value:backdrop,
+.panel-title:backdrop,
+.panel-hint:backdrop,
+.med-row-title:backdrop,
+.med-row-sub:backdrop,
+.med-row-days:backdrop,
+.field-label:backdrop,
+.reminder-title:backdrop,
+.reminder-sub:backdrop,
+.warning-text:backdrop,
+.danger-text:backdrop {
+  opacity: 1;
+}
+
+button:focus,
+entry:focus,
+spinbutton:focus,
+switch:focus {
+  outline: 3px solid #b7c0d9;
+  outline-offset: 2px;
+}

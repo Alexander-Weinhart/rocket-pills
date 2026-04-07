@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Octagon pill shape">
+  <path id="pill-body" d="M84 24h72l50 50v72l-50 50H84l-50-50V74Z" fill="var(--pill-base, #ffffff)" stroke="var(--pill-edge, #d4d4d4)" stroke-width="4" stroke-linejoin="round" />
+</svg>

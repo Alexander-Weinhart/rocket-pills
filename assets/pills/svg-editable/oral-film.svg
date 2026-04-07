@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Editable oral film strip">
+  <defs>
+    <linearGradient id="filmPacket" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="var(--foil-base, #e8edf0)" />
+      <stop offset="1" stop-color="#cfd6db" />
+    </linearGradient>
+    <linearGradient id="filmStrip" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="rgba(255,255,255,0.85)" />
+      <stop offset="1" stop-color="var(--pill-base, rgba(221, 234, 238, 0.9))" />
+    </linearGradient>
+  </defs>
+  <rect x="26" y="26" width="268" height="148" rx="16" fill="url(#filmPacket)" stroke="var(--pill-edge, #8c99a3)" stroke-width="4" />
+  <rect x="74" y="58" width="172" height="84" rx="10" fill="url(#filmStrip)" stroke="rgba(126,142,151,0.45)" stroke-width="2" />
+  <path d="M92 84h136" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="3" stroke-linecap="round" />
+</svg>
